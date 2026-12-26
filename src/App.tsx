@@ -1,5 +1,5 @@
-
 import { useEffect, useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { supabase } from "./supabase";
 import {
   Home, Heart, Search, MoreHorizontal, Users, MessageCircle,
@@ -662,6 +662,9 @@ export default function App() {
       </nav>
 
       <footer>هوانا © 2026 — صداقة • احترام • أمان</footer>
+
+      <SpeedInsights />
     </main>
   );
 }
+       
